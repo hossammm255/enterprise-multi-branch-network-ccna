@@ -1,5 +1,3 @@
-# enterprise-multi-branch-network-ccna
-Multi-branch enterprise network topology built in Cisco Packet Tracer featuring HQ, Branches A &amp; B, Data Center, DMZ, OSPF, EtherChannel, HSRP, WLC/AP wireless, VLANs, and ACL security segmentation.
 # Multi-Site Enterprise Network Architecture (Cisco Packet Tracer)
 
 A production-grade, multi-branch enterprise network designed, built, and verified in **Cisco Packet Tracer**. This architecture simulates a resilient, segmented corporate infrastructure connecting a **Headquarters Campus**, two **Regional Branch Offices**, an **Enterprise Data Center & DMZ**, and an **ISP Internet Edge** over an **OSPF Area 0** WAN backbone.
