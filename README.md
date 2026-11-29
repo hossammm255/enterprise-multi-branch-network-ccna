@@ -43,8 +43,8 @@ The network is segmented into five logical zones using a hierarchical **Core / D
 ## Repository Structure
 
 ```text
-├── topology/
-│   └── enterprise-multi-site-network.pkt   # Cisco Packet Tracer project file
-├── configs/                                # Running configurations by device
-├── screenshots/                            # Topology, CLI verification, and PDU test captures
-└── README.md
+├── enterprise-multi-branch-network-ccna.pkt   # Cisco Packet Tracer project file
+├── enterprise-multi-branch-network-ccna1.png  # Enterprise topology overview
+├── enterprise-multi-branch-network-ccna2.png  # Network details & verification
+├── LICENSE                                    # MIT License
+└── README.md                                  # Project documentation
