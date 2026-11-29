@@ -4,7 +4,8 @@ Multi-branch enterprise network topology built in Cisco Packet Tracer featuring 
 
 A production-grade, multi-branch enterprise network designed, built, and verified in **Cisco Packet Tracer**. This architecture simulates a resilient, segmented corporate infrastructure connecting a **Headquarters Campus**, two **Regional Branch Offices**, an **Enterprise Data Center & DMZ**, and an **ISP Internet Edge** over an **OSPF Area 0** WAN backbone.
 
-![Enterprise Topology Overview](screenshots/topology-overview.png)
+![Enterprise Topology Overview](enterprise-multi-branch-network-ccna1.png)
+![Network Verification & Details](enterprise-multi-branch-network-ccna2.png)
 
 ---
 
